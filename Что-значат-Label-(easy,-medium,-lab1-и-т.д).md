@@ -7,4 +7,5 @@
 * lab3 - задание для третьей лабораторной.
 
 Так выглядят метки в разделе Issues:
+
 <img width="477" alt="image" src="https://github.com/vinokurov-and/kguProject/assets/48560509/fe1a485c-0105-46ad-8313-e25f85db2996">
